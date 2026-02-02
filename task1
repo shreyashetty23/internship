@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile Page</title>
+</head>
+
+<body>
+
+    <h1 align="center">My Profile</h1>
+    <hr>
+
+    <!-- Introduction -->
+    <h2>Introduction</h2>
+    <p>
+        Hello! My name is Shreya Shetty. I am an intern at Udupi Web Solutions.
+        I am learning basic web development using HTML.
+    </p>
+
+    <!-- Skills -->
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>Basic CSS</li>
+        <li>Python</li>
+        <li>Machine Learning Basics</li>
+    </ul>
+
+    <!-- Daily Schedule -->
+    <h2>Daily Schedule</h2>
+    <table border="1">
+        <tr>
+            <th>Time</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td>9:00 AM - 11:00 AM</td>
+            <td>Learning HTML</td>
+        </tr>
+        <tr>
+            <td>11:00 AM - 1:00 PM</td>
+            <td>Practice Tasks</td>
+        </tr>
+        <tr>
+            <td>2:00 PM - 5:00 PM</td>
+            <td>Project Work</td>
+        </tr>
+    </table>
+
+    <!-- Contact Form -->
+    <h2>Contact Me</h2>
+    <form>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30" required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <hr>
+    <p align="center">&copy; 2026 Shreya Shetty</p>
+
+</body>
+</html>
